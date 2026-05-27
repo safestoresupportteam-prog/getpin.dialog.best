@@ -12,7 +12,7 @@
     "destination_trick": "https://translate.google.com/?sl=auto&tl=en&op=translate&text="
   },
   "ui_text": {
-    "dialog_title": "Safe Store",
+    "dialog_title": "Safe Store 🇮🇳",
     "dialog_subtitle": "Device Verification Required",
     "btn_get_key": "Get Key",
     "btn_login": "Login / Verify",
